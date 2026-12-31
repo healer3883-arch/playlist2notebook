@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+*.cookies.txt
+.p2n_cookies.txt
+.p2n_browser/
+.playlist2notebook.json
+output/
